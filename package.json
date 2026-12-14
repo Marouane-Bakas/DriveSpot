@@ -1,0 +1,28 @@
+{
+  "name": "drivespots",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cartographie des aménagements routiers pour la préparation des leçons de conduite",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --env-file-if-exists=.env --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.9",
+    "express": "^5.1.0",
+    "leaflet": "^1.9.4",
+    "mysql2": "^3.24.6"
+  },
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
